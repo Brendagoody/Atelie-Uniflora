@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Michroma&family=New+Amsterdam&display=swap');
+
+
+footer {
+    color:#35553A;
+    background-color:#35553a65;
+    border-radius: 10px 70px 10px 70px;
+    width: 1340px;
+    height: 200px;
+    margin-top: 60px;
+    height: 90px;
+    
+}
+
+footer p {
+    text-align: center;
+    font-size: 15px;
+    font-family: "Edu AU VIC WA NT Hand", cursive;
+    font-weight: 400;
+}

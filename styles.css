@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Michroma&family=New+Amsterdam&display=swap');
+
+
+body{
+    background-image: url(img/Background.webp);
+}
+
+.container {
+    margin: 40px;
+    padding: 40px;
+    background-color: #3e6b453a;
+    width: 1180px;
+    border-radius: 20px 90px 20px 90px;
+    height: 800px;
+}
+
+#Banner img {
+    margin:-10px;
+    margin-top: -300px;
+}
+
+#linha h1 {
+    font-family: "Edu AU VIC WA NT Hand", cursive;
+    margin-top: -250px;
+    color: #35553A;
+    font-size: 70px;
+    font-weight: 100;
+    text-align: center;
+
+    
+}
+
+
+
+
+/* imagem*/
+.coleus img{
+    border-radius: 60%;
+    width: 400px;
+    margin: 10px;
+    padding-left: 100px;
+    padding-right: 200px;
+
+    }
+    
+/* esse mexe na div inteira*/
+.coleus{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+/*paragrafo*/
+.coleus p {
+    margin: 30px;
+    color: #35553A;
+    background-color: #35553a34;
+    padding: 50px;
+    border-radius: 60px 10px 60px 10px;
+    font-size: 20px;
+}
+
+/*--------------------------------------------------------------*/
+.jiboia img{
+    border-radius: 60%;
+    width: 400px;
+    margin: 10px;
+    padding-left: 100px;
+    padding-right: 200px;
+}
+
+.jiboia{
+    display: flex;
+        align-items: center;
+        margin-top: 40px;
+    }
+
+
+.jiboia p {
+    margin: 30px;
+    color: #35553A;
+    background-color: #35553a34;
+    padding: 50px;
+    border-radius: 60px 10px 60px 10px;
+    font-size: 20px;
+
+}
+/*--------------------------------------------------------------*/
+
+.costela-adao img{
+    border-radius: 60%;
+    width: 400px;
+    margin: 10px;
+    padding-left: 100px;
+    padding-right: 200px;
+}
+
+.costela-adao{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+    }
+    
+
+
+.costela-adao p {
+    margin: 30px;
+    color: #35553A;
+    background-color: #35553a34;
+    padding: 50px;
+    border-radius: 60px 10px 60px 10px;
+    font-size: 20px;
+}
+

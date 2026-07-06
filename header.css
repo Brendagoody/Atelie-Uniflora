@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Michroma&family=New+Amsterdam&display=swap');
+
+body{
+    background-image: url(img/Background.webp);
+}
+
+#titulo_inicial{
+    color: #35553A;
+    text-align: left;
+    font-family: "Edu AU VIC WA NT Hand", cursive;
+    font-size: 40px;
+    margin: 5px;
+    font-weight: 200;
+    background-color: #2438272a;
+    border-radius:60px 10px 30px 20px;
+    padding: 20px;
+}
+#titulo_inicial:hover{
+    background-color:#35553a27;
+    color: #ffffff;
+    border-radius: 80px 20px 60px 10px;
+}
+
+header { 
+    position:sticky;
+    top: 10px;
+    background-color: #5f996959;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5px;
+    border-radius: 120px 10px 120px 20px;
+    height: 200px;
+}
+
+
+/* tira as bolinhas da lista*/
+
+    nav ul li {
+        display: inline-table;
+        line-height: 40px;
+    }
+   /*nav(navegação), ul(lista), li(linha), a(link)*/
+    nav ul li a {
+        color: #35553A;
+        font-family:"Edu AU VIC WA NT Hand", cursive;
+        font-size: 15px;
+        margin: 5px;
+        padding: 5px;
+        font-weight: 600;
+        background-color: #2438272a;
+        font-style: none;
+        border-radius: 10px;
+    }
+
+    /* aqui ele vai criar aquele "botao" ao passar o mouse*/
+    nav ul li a:hover {
+        background-color: #35553a8f;
+        border-bottom: 6px;
+        color:#ffffffb4;
+
+        border-radius:30px 5px 30px 5px;
+        
+    }
+    
